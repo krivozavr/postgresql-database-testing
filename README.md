@@ -27,6 +27,22 @@
 
 Между таблицами настроены первичные и внешние ключи.
 
+## Материалы проекта
+
+### SQL-скрипты базы данных
+- [Создание таблиц](database/create-tables.sql)
+- [Добавление тестовых данных](database/insert-test-data.sql)
+
+### SQL-запросы
+- [SELECT и WHERE](sql-queries/select-where.sql)
+- [JOIN](sql-queries/joins.sql)
+- [Агрегатные функции](sql-queries/aggregations.sql)
+- [Негативное тестирование](sql-queries/negative-testing.sql)
+- [Транзакции](sql-queries/transactions.sql)
+
+### Тестовая документация
+- [Тест-кейсы Database Testing](test-cases/test-cases.md)
+
 ## Выполненные проверки
 
 ### 1. Базовые SQL-запросы
